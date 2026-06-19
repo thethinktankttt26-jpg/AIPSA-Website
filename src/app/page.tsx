@@ -1,65 +1,147 @@
-import Image from "next/image";
+  import Link from "next/link";
 
-export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+  import Image from "next/image";
+
+
+  export default function Home() {
+    return (
+      <main className="min-h-screen">
+
+      {/* Navigation */}
+
+  <nav className="flex justify-between items-center px-8 py-6 border-b">
+    <Image
+    src="/logo.png"
+    alt="AIPSA"
+    width={120}
+    height={40}
+  />
+
+    <div className="flex gap-6">
+      <Link href="/faq">FAQ</Link>
+      <Link href="/contact">Contact Us</Link>
     </div>
-  );
-}
+  </nav>
+
+        {/* Hero Section */}
+
+        <section className="flex flex-col items-center justify-center text-center py-32 px-6">
+          <h1 className="text-6xl font-bold mb-6">
+            AIPSA
+          </h1>
+
+          <p className="text-2xl mb-4">
+            Track products.
+          </p>
+
+          <p className="text-2xl mb-4">
+            Monitor price changes.
+          </p>
+
+          <p className="text-2xl mb-10">
+            Shop smarter.
+          </p>
+
+          <button className="bg-black text-white px-8 py-3 rounded-lg">
+            Coming Soon
+          </button>
+        </section>
+
+        {/* About Section */}
+
+        <section className="max-w-4xl mx-auto px-6 py-20">
+          <h2 className="text-4xl font-bold mb-6">
+            What is AIPSA?
+          </h2>
+
+          <p className="text-lg leading-8">
+            AIPSA helps shoppers track products, monitor price changes,
+            receive alerts and make smarter shopping decisions across
+            their favourite retailers.
+          </p>
+        </section>
+
+        {/* Features Section */}
+
+        <section className="py-20 px-6">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-4xl font-bold mb-10">
+              Features
+            </h2>
+
+            <ul className="space-y-4 text-lg">
+              <li>✓ Product Tracking</li>
+              <li>✓ Price Monitoring</li>
+              <li>✓ Smart Alerts</li>
+              <li>✓ Favourite Retailers</li>
+            </ul>
+
+            <p className="mt-10 text-gray-600">
+              Coming Soon
+            </p>
+          </div>
+        </section>
+
+
+  {/* Current Status */}
+
+  <section className="py-20 px-6">
+    <div className="max-w-4xl mx-auto">
+      <h2 className="text-4xl font-bold mb-6">
+        Current Status
+      </h2>
+
+      <p className="text-lg leading-8">
+        AIPSA is currently under development.
+        Product tracking, price monitoring and smart alerts
+        are being actively built and tested.
+      </p>
+
+      <p className="mt-6 text-gray-600">
+        Public release coming soon.
+      </p>
+    </div>
+  </section>
+
+  {/* Download */}
+
+  <section className="py-20 text-center">
+    <h2 className="text-4xl font-bold mb-10">
+      Get AIPSA
+    </h2>
+
+    <div className="flex justify-center gap-6">
+      <button className="bg-black text-white px-8 py-3 rounded-lg">
+        App Store - Coming Soon
+      </button>
+
+    <p className="mt-4 text-sm text-gray-600">
+  Currently in development - Launching Soon
+</p>
+
+      <button className="bg-black text-white px-8 py-3 rounded-lg">
+        Google Play - Coming Soon
+      </button>
+      
+    </div>
+  </section>
+
+        {/* Footer */}
+
+      <footer className="border-t py-10 text-center text-sm text-gray-600">
+    <div className="flex justify-center gap-6 flex-wrap">
+      <Link href="/privacy">Privacy Policy</Link>
+      <Link href="/terms">Terms & Conditions</Link>
+      <Link href="/faq">FAQ</Link>
+      <Link href="/contact">Contact Us</Link>
+      <Link href="/delete-account">Delete Account</Link>
+    </div>
+
+    <p className="mt-4">
+      © 2026 AIPSA
+    </p>
+  </footer>
+
+      </main>
+    );
+  }
